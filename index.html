@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #1b1b1b;
+  --fg: #fff;
+  --accent: orange;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font: 20px Verdana, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+a { color: var(--accent); }
+a:hover { color: hotpink; }
+button {
+  background: #333;
+  color: inherit;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#n { font-size: 48px; font-weight: bold; }
+</style>
+<div id="ui">
+  <p>initial ui</p>
+</div>
+<script type="module" src="main.js"></script>
